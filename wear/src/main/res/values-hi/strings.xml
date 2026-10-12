@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_battery">घड़ी की बैटरी</string>
+    <string name="battery_percentage">%1$d%%</string>
+    <string name="battery_percentage_unavailable">--%</string>
+    <string name="charging">चार्ज हो रही है</string>
+    <string name="not_charging">चार्ज नहीं हो रही है</string>
+    <string name="battery_unavailable">बैटरी उपलब्ध नहीं है</string>
+    <string name="battery_status_description">घड़ी की बैटरी %1$d प्रतिशत, %2$s</string>
+    <string name="battery_unavailable_description">घड़ी की बैटरी उपलब्ध नहीं है</string>
+    <string name="tile_label">बैटरी %</string>
+    <string name="tile_description">घड़ी की बैटरी का प्रतिशत और चार्जिंग स्थिति दिखाता है</string>
+</resources>

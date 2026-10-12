@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "LINKED_RESOURCES_PROTO_FORMAT",
+    "kind": "Directory"
+  },
+  "applicationId": "com.varunmanojkumar.batterylevel",
+  "variantName": "release",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 3700701,
+      "versionName": "7",
+      "outputFile": "linked-resources-proto-format-release.ap_"
+    }
+  ],
+  "elementType": "File"
+}

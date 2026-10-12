@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="partial_results">
+    <map id="UnsafeImplicitIntentLaunch">
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.varunmanojkumar.batterylevel.wear.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="drawable[ic_launcher(U),tile_preview(U),symbol_bolt(U)],font[roboto_condensed_variable(R)],string[app_name(U),tile_description(U),tile_label(U),watch_battery(U),battery_percentage(U),battery_percentage_unavailable(U),charging(U),not_charging(U),battery_unavailable(U),battery_status_description(U),battery_unavailable_description(U)],style[Theme_BatteryLevel_Wear(U)];;;;"/>
+    </map>
+
+</incidents>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Battery %</string>
+    <string name="battery_percentage">%1$d%%</string>
+    <string name="battery_percentage_unavailable">--%</string>
+    <string name="battery_status_description" tools:ignore="PluralsCandidate">Watch battery %1$d percent, %2$s</string>
+    <string name="battery_unavailable">Battery unavailable</string>
+    <string name="battery_unavailable_description">Watch battery unavailable</string>
+    <string name="charging">Charging</string>
+    <string name="not_charging">Not charging</string>
+    <string name="tile_description">Shows the watch battery percentage and charging status</string>
+    <string name="tile_label">Battery %</string>
+    <string name="watch_battery">Watch battery</string>
+    <style name="Theme.BatteryLevel.Wear" parent="android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

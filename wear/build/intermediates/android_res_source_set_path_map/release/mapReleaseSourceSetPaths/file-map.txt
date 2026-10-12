@@ -1,0 +1,9 @@
+com.varunmanojkumar.batterylevel.wear-pngs-0 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\generated\res\pngs\release
+com.varunmanojkumar.batterylevel.wear-updated_navigation_xml-1 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\generated\updated_navigation_xml\release
+com.varunmanojkumar.batterylevel.wear-packageReleaseResources-2 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.varunmanojkumar.batterylevel.wear-packageReleaseResources-3 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.varunmanojkumar.batterylevel.wear-merged-not-compiled-resources-4 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\intermediates\merged-not-compiled-resources\release
+com.varunmanojkumar.batterylevel.wear-release-5 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\build\intermediates\merged_res\release\mergeReleaseResources
+com.varunmanojkumar.batterylevel.wear-main-6 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\res
+com.varunmanojkumar.batterylevel.wear-release-7 C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\release\res
+gradleHome-0 C:\Users\varun.VARUN-DELL\.gradle

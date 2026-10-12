@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-release-49:\\drawable_tile_preview.xml.flat",
+        "source": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-main-50:\\drawable\\tile_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-release-49:\\raw_roboto_condensed_ofl.txt.flat",
+        "source": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-main-50:\\raw\\roboto_condensed_ofl.txt"
+    },
+    {
+        "merged": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-release-49:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-main-50:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.varunmanojkumar.batterylevel.wear-release-49:/drawable_tile_preview.xml.flat",
+        "source": "com.varunmanojkumar.batterylevel.wear-main-50:/drawable/tile_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-release-49:\\drawable_symbol_bolt.xml.flat",
+        "source": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-main-50:\\drawable\\symbol_bolt.xml"
+    },
+    {
+        "merged": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-release-49:\\font_roboto_condensed_variable.ttf.flat",
+        "source": "C:\\Users\\varun.VARUN-DELL\\.gradle\\daemon\\9.4.1\\com.varunmanojkumar.batterylevel.wear-main-50:\\font\\roboto_condensed_variable.ttf"
+    }
+]

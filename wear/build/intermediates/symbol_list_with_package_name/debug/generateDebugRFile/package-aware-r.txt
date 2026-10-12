@@ -1,0 +1,17 @@
+com.varunmanojkumar.batterylevel.wear
+drawable ic_launcher
+drawable symbol_bolt
+drawable tile_preview
+font roboto_condensed_variable
+string app_name
+string battery_percentage
+string battery_percentage_unavailable
+string battery_status_description
+string battery_unavailable
+string battery_unavailable_description
+string charging
+string not_charging
+string tile_description
+string tile_label
+string watch_battery
+style Theme_BatteryLevel_Wear

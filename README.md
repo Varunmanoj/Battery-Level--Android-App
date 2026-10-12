@@ -5,10 +5,12 @@ An Android App to View Battery Level of Phone for people with visual impairment 
 ## Technical stack
 
 - Kotlin with Jetpack Compose and Material 3
+- Compose for Wear OS Material 3 with a standalone Wear app and Tile
 - Material Symbols vector icons and Material You dynamic color
 - Edge-to-edge, adaptive phone/tablet layouts
 - Compiles and targets Android API 37 for Android 16 and Android 17 compatibility
 - Supports Android 6.0 (API 23) and newer
+- Supports Wear OS 4 (API 33) and newer, including Wear OS 6
 
 This app aims to make it easier to view the phone/tablet’s battery %  and charging status in Large Font, Bold Text and Speech.
 This is an Open Source Project developed specially for users with visual Impairments in mind. 
@@ -34,6 +36,18 @@ The app has been tested with Talkback -Android's Screen Reader. The App also com
 - Adapts for Landscape and Portrait orientations
 - Supports Dark Mode
 - Accessible with Talk Back and other Screen Readers on Android
+- Shows the watch's battery percentage and charging status in a large-font Wear OS app
+- Includes a Wear OS Tile for glanceable battery status and quick access to the app
+
+## Build the Wear OS app
+
+Build the separate watch APK and Android App Bundle with:
+
+```powershell
+.\gradlew.bat :wear:assembleDebug :wear:bundleRelease
+```
+
+The Wear artifact uses the same application ID as the phone app so both form factors can share the same Google Play listing. The watch app remains fully functional without a paired phone.
 ## Langauges Supported
 1. English
 2. Hindi

@@ -1,0 +1,217 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.varunmanojkumar.batterylevel"
+4    android:versionCode="3700701"
+5    android:versionName="7" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="33"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-feature
+11-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:4:5-6:35
+12        android:name="android.hardware.type.watch"
+12-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:5:9-51
+13        android:required="true" />
+13-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:6:9-32
+14
+15    <queries>
+15-->[androidx.wear.tiles:tiles:1.6.1] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7d0b58efd9177b09f6c2b0e2b61a3e20\transformed\tiles-1.6.1\AndroidManifest.xml:7:5-11:15
+16        <intent>
+16-->[androidx.wear.tiles:tiles:1.6.1] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7d0b58efd9177b09f6c2b0e2b61a3e20\transformed\tiles-1.6.1\AndroidManifest.xml:8:9-10:18
+17            <action android:name="androidx.wear.tiles.action.BIND_UPDATE_REQUESTER" />
+17-->[androidx.wear.tiles:tiles:1.6.1] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7d0b58efd9177b09f6c2b0e2b61a3e20\transformed\tiles-1.6.1\AndroidManifest.xml:9:13-87
+17-->[androidx.wear.tiles:tiles:1.6.1] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7d0b58efd9177b09f6c2b0e2b61a3e20\transformed\tiles-1.6.1\AndroidManifest.xml:9:21-84
+18        </intent>
+19    </queries>
+20
+21    <permission
+21-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.varunmanojkumar.batterylevel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.varunmanojkumar.batterylevel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:8:5-53:19
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.19.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\ece04a672e17118458493a22c06e5e87\transformed\core-1.19.0\AndroidManifest.xml:28:18-86
+29        android:extractNativeLibs="false"
+29-->INJECTED
+30        android:icon="@drawable/ic_launcher"
+30-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:9:9-45
+31        android:label="@string/app_name"
+31-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:10:9-41
+32        android:roundIcon="@drawable/ic_launcher"
+32-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:11:9-50
+33        android:supportsRtl="true"
+33-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:12:9-35
+34        android:theme="@style/Theme.BatteryLevel.Wear" >
+34-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:13:9-55
+35        <meta-data
+35-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:15:9-17:36
+36            android:name="com.google.android.wearable.standalone"
+36-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:16:13-66
+37            android:value="true" />
+37-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:17:13-33
+38
+39        <activity
+39-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:19:9-27:20
+40            android:name="com.varunmanojkumar.batterylevel.wear.MainActivity"
+40-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:20:13-41
+41            android:exported="true"
+41-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:21:13-36
+42            android:taskAffinity="" >
+42-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:22:13-36
+43            <intent-filter>
+43-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:23:13-26:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:24:17-69
+44-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:24:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:25:17-77
+46-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:25:27-74
+47            </intent-filter>
+48        </activity>
+49
+50        <receiver
+50-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:29:9-36:20
+51            android:name="com.varunmanojkumar.batterylevel.wear.PowerConnectionReceiver"
+51-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:30:13-52
+52            android:exported="false" >
+52-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:31:13-37
+53            <intent-filter>
+53-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:32:13-35:29
+54                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+54-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:33:17-87
+54-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:33:25-84
+55                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+55-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:34:17-90
+55-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:34:25-87
+56            </intent-filter>
+57        </receiver>
+58
+59        <service
+59-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:38:9-52:19
+60            android:name="com.varunmanojkumar.batterylevel.wear.BatteryTileService"
+60-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:39:13-47
+61            android:description="@string/tile_description"
+61-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:40:13-59
+62            android:exported="true"
+62-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:41:13-36
+63            android:icon="@drawable/ic_launcher"
+63-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:42:13-49
+64            android:label="@string/tile_label"
+64-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:43:13-47
+65            android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER" >
+65-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:44:13-91
+66            <intent-filter>
+66-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:45:13-47:29
+67                <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />
+67-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:46:17-88
+67-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:46:25-85
+68            </intent-filter>
+69
+70            <meta-data
+70-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:49:13-51:61
+71                android:name="androidx.wear.tiles.PREVIEW"
+71-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:50:17-59
+72                android:resource="@drawable/tile_preview" />
+72-->C:\Users\varun.VARUN-DELL\Documents\GitHub\Battery-Level--Android-App\wear\src\main\AndroidManifest.xml:51:17-58
+73        </service>
+74
+75        <uses-library
+75-->[androidx.wear.compose:compose-foundation:1.6.2] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\93cb5c9df22646a641bccbca85691662\transformed\compose-foundation-1.6.2\AndroidManifest.xml:23:9-25:40
+76            android:name="wear-sdk"
+76-->[androidx.wear.compose:compose-foundation:1.6.2] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\93cb5c9df22646a641bccbca85691662\transformed\compose-foundation-1.6.2\AndroidManifest.xml:24:13-36
+77            android:required="false" />
+77-->[androidx.wear.compose:compose-foundation:1.6.2] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\93cb5c9df22646a641bccbca85691662\transformed\compose-foundation-1.6.2\AndroidManifest.xml:25:13-37
+78        <uses-library
+78-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+79            android:name="androidx.window.extensions"
+79-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+80            android:required="false" />
+80-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+81        <uses-library
+81-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+82            android:name="androidx.window.sidecar"
+82-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+83            android:required="false" />
+83-->[androidx.window:window:1.5.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5f05beb93a6d5dad800164961f1726b3\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+84
+85        <provider
+85-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+86            android:name="androidx.startup.InitializationProvider"
+86-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+87            android:authorities="com.varunmanojkumar.batterylevel.androidx-startup"
+87-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+88            android:exported="false" >
+88-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+89            <meta-data
+89-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+90-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+91                android:value="androidx.startup" />
+91-->[androidx.emoji2:emoji2:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\7de581a938c1b5921bd8a4f3f0b5d8e1\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\e12e7ea530f660add67e94d2d5439e82\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+93-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\e12e7ea530f660add67e94d2d5439e82\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:30:17-78
+94                android:value="androidx.startup" />
+94-->[androidx.lifecycle:lifecycle-process:2.11.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\e12e7ea530f660add67e94d2d5439e82\transformed\lifecycle-process-2.11.0\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+97                android:value="androidx.startup" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+98        </provider>
+99
+100        <receiver
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+101            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+102            android:directBootAware="false"
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+103            android:enabled="true"
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+104            android:exported="true"
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+105            android:permission="android.permission.DUMP" >
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+107                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+110                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+113                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+116                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\varun.VARUN-DELL\.gradle\caches\9.4.1\transforms\5bc1b3aa74672a4c9b39d3f4290e8e1b\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+117            </intent-filter>
+118        </receiver>
+119    </application>
+120
+121</manifest>
